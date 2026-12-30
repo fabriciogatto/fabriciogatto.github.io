@@ -62,10 +62,22 @@ nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{padding:10px 0;text-decoration:
 <div class="row"><h3>Arquitetura das transações de dívida</h3><div class="when">Desde 2023</div><p>Liderei o desenho da arquitetura das transações, os acordos para regularizar débitos com desconto e parcelamento. Em 2024 e 2025, a Procuradoria-Geral Federal arrecadou, somados, R$ 6,46 bilhões em dívida ativa de autarquias e fundações.</p><p>Dados oficiais: <a href="https://sites.tcu.gov.br/recursos/contas-do-presidente-2024/1%20Relat%C3%B3rio%20CG2024.pdf">2024, R$ 3,53 bilhões (TCU)</a> e <a href="https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/avaliacao-da-gestao-dos-administradores/prestacao-de-contas-do-presidente-da-republica/arquivos/2026/pcpr2025.pdf">2025, R$ 2,93 bilhões (CGU)</a>.</p><p>Na imprensa: <a href="https://www.conjur.com.br/2026-jul-07/comrating-pgf-arrecada-mais-ajuizando-80-menos-execucoes-fiscais/">ConJur</a>, <a href="https://agenciainfra.com/blog/da-cobranca-a-solucao-a-mudanca-da-pgf-na-agenda-de-transacoes-publicas/">Agência iNFRA</a>.</p></div>
 </div></div></section>
 
-<section class="band sec" id="palestras"><div class="in"><h2>Palestras</h2><div>
-<div class="row"><h3>3º Fórum de Transformação Digital da Advocacia Pública</h3><div class="when">16 de junho de 2026, 9h. Brasília</div><p>Painel "Transformação digital na cobrança e recuperação de créditos não tributários", como coordenador-geral substituto de Dívida e Cálculos. <a href="https://www.gov.br/agu/pt-br/assuntos-1/transformacao-digital">Página do evento</a> e <a href="https://www.gov.br/agu/pt-br/assuntos-1/transformacao-digital/programacao-1.pdf">programação completa (PDF)</a>.</p></div>
-<div class="row"><h3>Transformação Digital da Advocacia Pública Nacional, 2ª edição</h3><div class="when">9 de dezembro de 2025, 9h. On-line</div><p>Painel "Protagonismo digital e superconvergência", como coordenador da Coordenação de Dados. <a href="https://www.gov.br/agu/pt-br/assuntos-1/transformacao-digital/agenda_completa_transformacao_digital_agu.pdf">Programação completa (PDF)</a>.</p></div>
-</div></div></section>
+<style>
+.talk{align-items:start}.talk h2{grid-area:1/1}
+.wide{grid-area:1/2;margin:0;overflow:hidden}.wide img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.tall{grid-area:1/1/3/2;align-self:end;margin:clamp(72px,9vw,112px) -22% 0 0;z-index:1;position:relative;border:10px solid var(--bg);border-left:0}
+.tall::before{content:"";position:absolute;inset:auto 0 -10px -10px;width:60%;height:38%;background:var(--pea);z-index:-1}
+.tall img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.info{grid-area:2/2;padding-left:14%}.more{grid-column:2;border-top:1px solid var(--soft);padding-top:18px}
+@media(max-width:720px){.talk h2,.wide,.tall,.info,.more{grid-area:auto}.wide{margin:0 -5vw}.tall{width:62%;margin:-32px 0 0 auto;border:8px solid var(--bg);border-right:0}.tall::before{inset:auto -8px -8px auto}.info{padding:0}}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.wide img{animation:z linear both;animation-timeline:view()}@keyframes z{from{transform:scale(1.1)}to{transform:scale(1)}}}}
+</style>
+<section class="band sec" id="palestras"><div class="in talk"><h2>Palestras</h2>
+<figure class="wide"><img src="img/forum-2026-painel-1600.jpg" srcset="img/forum-2026-painel-800.jpg 800w,img/forum-2026-painel-1600.jpg 1600w" sizes="(max-width:720px) 100vw,820px" width="1600" height="900" loading="lazy" alt="Painel com quatro participantes no palco do 3º Fórum de Transformação Digital da Advocacia Pública, diante de um telão sobre cobrança inteligente"></figure>
+<figure class="tall"><img src="img/forum-2026-palco-900.jpg" srcset="img/forum-2026-palco-480.jpg 480w,img/forum-2026-palco-900.jpg 900w" sizes="(max-width:720px) 62vw,420px" width="900" height="1200" loading="lazy" alt="Palestrante de terno fala ao microfone no palco do 3º Fórum de Transformação Digital"></figure>
+<div class="info"><h3>3º Fórum de Transformação Digital da Advocacia Pública</h3><div class="when">16 de junho de 2026, 9h. Brasília</div><p>Painel "Transformação digital na cobrança e recuperação de créditos não tributários", como coordenador-geral substituto de Dívida e Cálculos. <a href="https://www.gov.br/agu/pt-br/assuntos-1/transformacao-digital">Página do evento</a> e <a href="https://www.gov.br/agu/pt-br/assuntos-1/transformacao-digital/programacao-1.pdf">programação completa (PDF)</a>.</p></div>
+<div class="more"><h3>Transformação Digital da Advocacia Pública Nacional, 2ª edição</h3><div class="when">9 de dezembro de 2025, 9h. On-line</div><p>Painel "Protagonismo digital e superconvergência", como coordenador da Coordenação de Dados. <a href="https://www.gov.br/agu/pt-br/assuntos-1/transformacao-digital/agenda_completa_transformacao_digital_agu.pdf">Programação completa (PDF)</a>.</p></div>
+</div></section>
 
 <section class="band sec" id="pesquisa"><div class="in"><h2>Pesquisa</h2><div>
 <div class="row"><h3>IA generativa na advocacia pública federal</h3><div class="when">Mestrado em andamento. PROFIAP, UTFPR. Orientador: Gerson Ishikawa</div><p>Estudo como Advogados da União e Procuradores Federais recém-ingressos na AGU usam inteligência artificial generativa no trabalho.</p></div>
