@@ -28,10 +28,11 @@ a:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
 <style>
 .hero{background:var(--pea)}.hero a{text-decoration-color:var(--ink)}.hero a:focus-visible{outline-color:var(--ink)}
 nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{padding:10px 0;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
-.hero h1{font-size:clamp(42px,7.4vw,88px);margin-top:clamp(20px,4vw,48px);line-height:.98}
+.hero h1{font-size:clamp(40px,6.2vw,76px);margin:0;line-height:.98}
 .hero p{font-size:clamp(18px,2.2vw,23px);line-height:1.4;max-width:44ch;margin-top:16px}
 .dl{display:inline-block;margin-top:24px;padding:13px 22px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}.dl:hover{background:var(--deep)}
-.tl{margin-top:clamp(28px,4vw,52px)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:0 32px;align-items:end;margin-top:clamp(8px,2vw,24px)}.top>div{padding-bottom:36px}.ph{display:block;width:100%;height:auto}
+@media(max-width:720px){.top{grid-template-columns:minmax(0,1fr)}.ph{width:230px;order:-1}.top>div{padding:20px 0 28px;border-top:1px solid #1d2b1240}.top h1{margin-top:0}}
 .t{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;align-items:center;border-top:1px solid #1d2b1240;padding:9px 0;font-weight:600;font-size:15px}
 .t i{position:relative;font-style:normal;display:block;height:22px;background:var(--bg)}.t.now i{background:linear-gradient(90deg,var(--bg) 50%,var(--ink) 50%)}
 .ax{position:relative;height:24px;font-weight:400}.ax b{position:absolute;font-weight:400}
@@ -39,9 +40,10 @@ nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{padding:10px 0;text-decoration:
 </style>
 <header class="band hero"><div class="in">
 <nav aria-label="Seções"><a href="#experiencia">Experiência</a><a href="#realizacoes">Realizações</a><a href="#palestras">Palestras</a><a href="#pesquisa">Pesquisa</a><a href="#projetos">Projetos</a><a href="#formacao">Formação</a><a href="#contato">Contato</a></nav>
-<h1>Fabricio Gatto Lorenzoni</h1>
+<div class="top"><div><h1>Fabricio Gatto Lorenzoni</h1>
 <p>Direito, dados e software no setor público. Coordeno a área de Dívida na Diretoria de Inteligência Judicial e Inovação da AGU.</p>
-<a class="dl" href="curriculo-fabricio-gatto-lorenzoni.pdf" download>Baixar currículo em PDF</a>
+<a class="dl" href="curriculo-fabricio-gatto-lorenzoni.pdf" download>Baixar currículo em PDF</a></div>
+<img class="ph" src="img/retrato-800.webp" srcset="img/retrato-400.webp 400w,img/retrato-800.webp 800w" sizes="(max-width:720px) 230px,400px" width="800" height="731" alt="Retrato de Fabricio Gatto Lorenzoni"></div>
 <div class="tl">
 <div class="t"><span>Banco do Brasil</span><i style="width:22.7%"></i></div>
 <div class="t"><span>Receita Federal</span><i style="margin-left:25%;width:1.1%"></i></div>
@@ -54,14 +56,14 @@ nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{padding:10px 0;text-decoration:
 <main>
 <section class="band sec" id="experiencia" style="padding-top:clamp(32px,5vw,72px)"><div class="in"><h2>Experiência</h2><div>
 <div class="row"><h3>Coordenador de Dívida, AGU</h3><div class="when">Desde 2023. Diretoria de Inteligência Judicial e Inovação</div><p>Na AGU desde 2019. Antes da coordenação, atuei no desenvolvimento do Módulo Dívida do sistema Sapiens. Sou servidor de carreira da Susep, em exercício na AGU.</p></div>
-<div class="row"><h3>Auditor de seguradoras, previdência e capitalização, Susep</h3><div class="when">2010 a 2019</div><p>Fiscalização contábil prudencial e de conduta das empresas supervisionadas.</p></div>
-<div class="row"><h3>Analista Tributário, Receita Federal</h3><div class="when">2010. Foz do Iguaçu</div></div>
+<div class="row"><h3>Auditor de seguradoras, previdência e capitalização, Susep</h3><div class="when">2010 a 2019</div><p>Fiscalização contábil prudencial e de conduta das empresas supervisionadas. Fui conselheiro substituto no Conselho de Recursos do Sistema Nacional de Seguros Privados (CRSNSP).</p></div>
+<div class="row"><h3>Analista Tributário, Receita Federal</h3><div class="when">2010. Foz do Iguaçu</div><p>Elaboração de defesas em mandados de segurança impetrados contra o delegado da Receita Federal.</p></div>
 <div class="row"><h3>Banco do Brasil</h3><div class="when">2005 a 2009</div><p>De escriturário a gerente de conta empresarial, no Pilar Atacado.</p></div>
 </div></div></section>
 
 <section class="band sec" id="realizacoes"><div class="in"><h2>Realizações</h2><div>
 <div class="row"><h3>Arquitetura do Resolve Dívidas AGU</h3><div class="when">Lançado em outubro de 2025</div><p>Como coordenador de Dívida, liderei o desenho da arquitetura do portal em que cidadãos e empresas consultam, parcelam e pagam pela internet débitos com autarquias e fundações federais.</p><p>Na imprensa: <a href="https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-lanca-portal-para-regularizar-dividas-com-administracao-federal">AGU</a>, <a href="https://www.rotajuridica.com.br/agu-centraliza-atendimento-e-cria-portal-para-quitacao-rapida-de-debitos-inscritos-em-divida-ativa/">Rota Jurídica</a>, <a href="https://monitormercantil.com.br/agu-oferece-desconto-para-quitar-dividas-de-pequeno-valor/">Monitor Mercantil</a>, <a href="https://www.cnnbrasil.com.br/politica/agu-lanca-editais-para-renegociar-dividas-de-mei-e-ex-bolsistas/">CNN Brasil</a>.</p></div>
-<div class="row"><h3>Arquitetura das transações de dívida</h3><div class="when">Desde 2023</div><p>Liderei o desenho da arquitetura das transações, os acordos para regularizar débitos com desconto e parcelamento. Em 2024 e 2025, a Procuradoria-Geral Federal arrecadou, somados, R$ 6,46 bilhões em dívida ativa de autarquias e fundações.</p><p>Dados oficiais: <a href="https://sites.tcu.gov.br/recursos/contas-do-presidente-2024/1%20Relat%C3%B3rio%20CG2024.pdf">2024, R$ 3,53 bilhões (TCU)</a> e <a href="https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/avaliacao-da-gestao-dos-administradores/prestacao-de-contas-do-presidente-da-republica/arquivos/2026/pcpr2025.pdf">2025, R$ 2,93 bilhões (CGU)</a>.</p><p>Na imprensa: <a href="https://www.conjur.com.br/2026-jul-07/comrating-pgf-arrecada-mais-ajuizando-80-menos-execucoes-fiscais/">ConJur</a>, <a href="https://agenciainfra.com/blog/da-cobranca-a-solucao-a-mudanca-da-pgf-na-agenda-de-transacoes-publicas/">Agência iNFRA</a>.</p></div>
+<div class="row"><h3>Arquitetura das primeiras transações de dívida</h3><div class="when">Desde 2023</div><p>Liderei o desenho da arquitetura das primeiras transações, os acordos para regularizar débitos com desconto e parcelamento. Em 2024 e 2025, a Procuradoria-Geral Federal arrecadou, somados, R$ 6,46 bilhões em dívida ativa de autarquias e fundações.</p><p>Dados oficiais: <a href="https://sites.tcu.gov.br/recursos/contas-do-presidente-2024/1%20Relat%C3%B3rio%20CG2024.pdf">2024, R$ 3,53 bilhões (TCU)</a> e <a href="https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/avaliacao-da-gestao-dos-administradores/prestacao-de-contas-do-presidente-da-republica/arquivos/2026/pcpr2025.pdf">2025, R$ 2,93 bilhões (CGU)</a>.</p><p>Na imprensa: <a href="https://www.conjur.com.br/2026-jul-07/comrating-pgf-arrecada-mais-ajuizando-80-menos-execucoes-fiscais/">ConJur</a>, <a href="https://agenciainfra.com/blog/da-cobranca-a-solucao-a-mudanca-da-pgf-na-agenda-de-transacoes-publicas/">Agência iNFRA</a>.</p></div>
 </div></div></section>
 
 <style>
@@ -82,7 +84,7 @@ nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{padding:10px 0;text-decoration:
 </div></section>
 
 <section class="band sec" id="pesquisa"><div class="in"><h2>Pesquisa</h2><div>
-<div class="row"><h3>IA generativa na advocacia pública federal</h3><div class="when">Mestrado em andamento. PROFIAP, UTFPR. Orientador: Gerson Ishikawa</div><p>Estudo como Advogados da União e Procuradores Federais recém-ingressos na AGU usam inteligência artificial generativa no trabalho.</p></div>
+<div class="row"><h3>IA generativa na advocacia pública federal</h3><div class="when">Mestrado em andamento. PROFIAP, UTFPR. Orientador: Gerson Ishikawa</div><p>Estudo como Advogados da União e Procuradores Federais da AGU usam inteligência artificial generativa no trabalho.</p></div>
 <div class="row"><h3><a href="https://doity.com.br/anais/salvador2025/trabalho/481284">Inteligência artificial e produtividade na advocacia pública: uma revisão sistemática de literatura</a></h3><div class="when">14º CONEPA, Congresso Nacional de Estudantes e Profissionais de Administração. Salvador, outubro de 2025</div><p>Artigo em coautoria com Gerson Ishikawa, que apresentei durante o evento. Publicado nos <a href="https://doity.com.br/anais/salvador2025">anais do congresso</a> (ISSN 2764-7226).</p></div>
 </div></div></section>
 
